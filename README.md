@@ -1,10 +1,8 @@
-# consumo electrico
-**Integrantes:** Iara Jimenez, Luis Paz
+# Consumo electrico
+**Integrantes:** Iara Jiménez, Jorge Jaramillo
 
-**Pregunta:** ¿Quienes usan más redes duermen
-menos?
+**Pregunta:** ¿Cómo se comporta el consumo de energia electrica?
 
-**Hallazgo principal:** Sí, unos 15 minutos
-menos por cada hora más en redes.
+**Hallazgo principal:** El consumo eléctrico aumenta aproximadamente un 15% por cada hora adicional de uso de redes.
 
-**Historia en Tableau:** [Ver historia](link)
+**Historia en Tableau:** https://public.tableau.com/authoring/trabajo_equipo_12/Historia1#1
